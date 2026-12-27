@@ -186,7 +186,8 @@ private labels. See the [acceptance evidence](results/m12_summary.json).
 across two held-out B0 sessions with zero false positives (240 windows total).
 The [M13 baseline guide](docs/M13-baseline.md) documents selection, freezing,
 scoring and reproduction; [aggregate evidence](results/m13_summary.json)
-includes references, ablations and the independent audit. M14 and Gate 2 remain pending.
+includes references, ablations and the independent audit.
+**M14 is complete and Gate 2 passed:** see the [baseline validation](docs/phase2_validation.md).
 The [physical alarm-delivery proof of concept](docs/natural_alarm_delivery_poc.md)
 includes the measured eight-event result, prediction timeline, confusion matrices
 and reproduction commands using the archived physical capture.

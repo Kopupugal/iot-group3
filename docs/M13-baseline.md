@@ -1,6 +1,6 @@
 # M13 baseline event inference
 
-Status: **M13 complete**, measured and audited on 2026-12-26. M14 and Gate 2 pending.
+Status: **M13 complete**, measured and audited on 2026-12-26. Gate 2 passed in the later [M14 review](phase2_validation.md).
 
 This implements [the M13 plan](M13-implementation-plan.md) for the accepted
 [M12 dataset](M12-pi.md#accepted-physical-dataset). The target is an actual

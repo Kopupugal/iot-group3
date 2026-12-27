@@ -223,7 +223,7 @@ physical run was performed for this retrospective sign-off.
 Implementation sequence, proposed files, dataset protocol and acceptance checks:
 [Phase 2 implementation plan](phase2_implementation_plan.md). M10/M11/M12 are
 complete, including M12's accepted independent dataset. M13 is measured and
-complete; M14 and Gate 2 remain pending.
+complete; M14's review passed Gate 2.
 
 ### M10 - Generate repeatable events and private ground truth
 
@@ -325,7 +325,7 @@ sessions: TN=180, FP=0, FN=0, TP=60; precision/recall/F1/balanced accuracy=1,
 FPR=0. Both references, all three logistic projections and 20 validation-only
 permutation fits are saved. Reproduction and an independent 3,015-report audit
 passed. All 28 M13 tests passed; host suite: 224 passed, 12 skipped (236 run).
-The numerical comparison passes; M14 signal/timeline review and Gate 2 remain pending.
+The numerical comparison passes, and the later M14 review passed Gate 2.
 
 A separate [physical alarm-delivery proof of concept](natural_alarm_delivery_poc.md)
 has measured transfer from scheduled training to the archived physical run:
@@ -335,14 +335,20 @@ separately from the now-measured M13 onset-target protocol.
 
 ### M14 - Validate that the baseline leaks event information
 
-- [ ] **Milestone complete**
-- [ ] Plot packet sizes and traffic rate around independently logged events.
-- [ ] Check that any observed inference signal is consistent with allowed traffic metadata rather than label leakage or a split error.
-- [ ] If no measurable signal exists, document and revise the workload transparently, then repeat baseline collection/evaluation.
+- [x] **Milestone complete**
+- [x] Plot packet sizes and traffic rate around independently logged events.
+- [x] Check that any observed inference signal is consistent with allowed traffic metadata rather than label leakage or a split error.
+- [x] If no measurable signal exists, document and revise the workload transparently, then repeat baseline collection/evaluation. _(Not needed: a signal exists.)_
 
 **Depends on:** M13.  
 **Done when:** Held-out inference results and timelines support a measurable baseline signal. **Gate 2 passed.**  
-**Owner / evidence:** _Unassigned / pending._
+**Owner / evidence:** Claude (implementation), 2026-12-27; team review pending:
+[M14 validation and Gate 2 decision](phase2_validation.md) and
+[aggregate evidence](../results/phase2_baseline_summary.json). All ten sessions were
+rebuilt from their PCAPs without differences. All 60 held-out alarm changes were
+followed by a packet of at least 407 bytes within 0.112 s, with no unexplained large
+packets. Guessing from the regular schedule alone scores F1 0.696, so later phases
+must report that reference too. Based on archived recordings; no new hardware run.
 
 ## Phase 3: Privacy defenses
 
